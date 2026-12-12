@@ -1,16 +1,25 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Khemraj Bhattarai
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:2563EB&height=220&section=header&text=Khemraj%20Bhattarai&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=AI-Powered%20Vibe%20Coder&descAlignY=58&descSize=19" width="100%"/>
 
-### 🚀 AI-Powered Vibe Coder
+# 👋 Hello, World! I'm Khemraj Bhattarai
+
+### 🚀 AI-Powered Vibe Coder | App & Web Developer
 
 **Turning Ideas into Reality with AI.**
 
-I use AI-powered tools to transform creative ideas into real-world applications, websites, and digital solutions.
+I believe great ideas deserve to become reality.  
+I use AI-powered tools, creativity, and continuous learning to transform ideas into real-world applications, websites, and digital solutions.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Khemraj73-181717?style=for-the-badge&logo=github)](https://github.com/Khemraj73)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khemraj73@gmail.com)
+<br/>
+
+<a href="https://github.com/Khemraj73-coder">
+<img src="https://img.shields.io/badge/GitHub-Khemraj73--coder-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="mailto:khemraj73@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
 
@@ -18,56 +27,106 @@ I use AI-powered tools to transform creative ideas into real-world applications,
 
 ## 👨‍💻 About Me
 
-I'm an AI-powered builder who believes that creativity and technology can turn almost any idea into reality.
+Hi! I'm Khemraj, an AI-powered builder passionate about turning creative ideas into practical digital products.
 
-- 🤖 Passionate about AI-powered development and Vibe Coding.
-- 💡 Building apps and websites with the help of AI.
-- 🌱 Learning programming, Git, GitHub, and web development.
-- 🛠️ Exploring modern AI tools and development workflows.
-- 🚀 Turning everyday problems into practical digital solutions.
-- 🎯 Learning, experimenting, and building something new every day.
+I'm not a traditional coder. I'm a Vibe Coder who works with AI tools to design, develop, experiment, and build real applications.
 
-## 🛠️ Tools & Technologies
+- 🤖 Passionate about Artificial Intelligence and Vibe Coding.
+- 💡 Turning ideas into functional applications and websites.
+- 🌱 Learning programming and modern development workflows.
+- 🛠️ Exploring AI-powered development tools.
+- 🚀 Building useful digital solutions and experimenting with new technologies.
+- 🎯 Focused on learning, improving, and creating something meaningful.
+
+## 🛠️ My Technology Stack
 
 <div align="center">
 
-![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+### 🤖 AI & Vibe Coding
+
+<img src="https://skillicons.dev/icons?i=ai" />
+
+<img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
+
+### 💻 Development Tools
+
+<img src="https://skillicons.dev/icons?i=vscode,python,html,css,js,git,github,vscode" />
+
+### 🌐 Platforms & Technologies
+
+<img src="https://skillicons.dev/icons?i=github,git,vercel,netlify" />
 
 </div>
 
 ## 🚀 What I'm Building
 
-- 🌐 Modern websites and web applications.
-- 📱 Useful applications and digital tools.
-- 🤖 AI-powered productivity solutions.
-- 💼 Practical software for everyday challenges.
+I enjoy experimenting with technology and developing practical solutions using AI.
+
+| Area | Focus |
+|---|---|
+| 🌐 Web Development | Modern websites and web applications |
+| 📱 App Development | Useful applications and digital tools |
+| 🤖 AI Projects | AI-powered productivity solutions |
+| 💼 Business Tools | Software that solves real-world problems |
+| ⚡ Automation | Smarter and more efficient workflows |
 
 ## 📚 Currently Learning
 
 - AI-Assisted Software Development
 - Vibe Coding & Prompt Engineering
-- Python & Programming Fundamentals
+- Python Programming
 - Git & GitHub
-- Web Development & Deployment
-- Building and Launching Real-World Projects
+- Web Development
+- Application Deployment
+- AI Integration & Automation
 
-## 💭 My Philosophy
-
-> "You don't need to know everything to start building. Start with an idea, learn along the way, and use technology to bring your imagination to life."
-
-## 📊 My GitHub Statistics
+## 🌟 Featured Projects
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Khemraj73&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khemraj73&layout=compact&theme=tokyonight&hide_border=true" width="48%"/>
+<a href="https://github.com/Khemraj73-coder?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_My_Projects-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<img src="https://streak-stats.demolab.com?user=Khemraj73&theme=tokyonight&hide_border=true" width="70%"/>
+</div>
+
+I'm continuously working on new ideas and improving my existing projects.
+
+Check out my repositories to see what I'm building!
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Khemraj73-coder&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khemraj73-coder&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Khemraj73-coder&theme=tokyonight&hide_border=true" />
+
+</div>
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Khemraj73-coder/Khemraj73-coder/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
+
+</div>
+
+## 💭 My Philosophy
+
+<div align="center">
+
+### "Start with an idea. Build with AI. Learn by creating. Improve every day."
+
+I believe the future belongs to curious minds who are willing to learn, experiment, and build.
+
+**You don't need to know everything to start creating something amazing.**
 
 </div>
 
@@ -77,14 +136,22 @@ I'm an AI-powered builder who believes that creativity and technology can turn a
 
 <div align="center">
 
-📧 **Email:** khemraj73@gmail.com
+<a href="https://github.com/Khemraj73-coder">
+<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github"/>
+</a>
 
-💻 **GitHub:** [github.com/Khemraj73](https://github.com/Khemraj73)
+<a href="mailto:khemraj73@gmail.com">
+<img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-⭐ If you like my work, feel free to explore my repositories and give them a star!
+<br/><br/>
+
+⭐ If you like my work, explore my repositories and consider giving them a star!
 
 ### Thanks for visiting my profile! 🙌
 
 **Keep Learning. Keep Building. Keep Innovating. 🚀**
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:312E81,100:0F172A&height=120&section=footer" width="100%"/>
