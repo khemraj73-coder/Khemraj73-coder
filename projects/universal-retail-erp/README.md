@@ -2,7 +2,7 @@
 
 **Working codename:** RetailFlow ERP  
 **Owner:** Khemraj Bhattarai · [Khemraj73-coder](https://github.com/Khemraj73-coder)  
-**Status:** Architecture and product definition started; implementation not yet production-ready.
+**Status:** Dedicated repository created; executable MVP foundation and CI are in development. Not production-ready.
 
 Universal Retail ERP is a multi-platform, offline-capable retail operations system for independent shops and growing retailers across categories: grocery/kirana, wholesale, fashion, mobile/electronics, pharmacy (subject to jurisdiction-specific controls), hardware, stationery, and general retail.
 
@@ -43,4 +43,4 @@ Universal Retail ERP is a multi-platform, offline-capable retail operations syst
 
 See [Product Requirements](docs/PRODUCT_REQUIREMENTS.md), [Architecture](docs/ARCHITECTURE.md), [Roadmap](docs/ROADMAP.md), and [Security](docs/SECURITY.md).
 
-**Current gate:** Create a dedicated GitHub repository named `retailflow-erp` before placing application source code here. The current GitHub connection can read and write files/issues in existing repositories, but does not expose a repository-creation action. These planning documents are therefore temporarily stored in the profile repository; they are not a substitute for the dedicated repository.
+**Dedicated repository:** [khemraj73-coder/retailflow-erp](https://github.com/khemraj73-coder/retailflow-erp). The active source code, tests and CI now live there. This document remains the product definition and planning reference.
