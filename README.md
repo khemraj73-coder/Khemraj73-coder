@@ -155,3 +155,32 @@ I believe the future belongs to curious minds who are willing to learn, experime
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:312E81,100:0F172A&height=120&section=footer" width="100%"/>
+
+
+## 💼 Products & Services
+
+I build practical software for small businesses, productivity and Nepali-language users. Selected projects:
+
+| Product | What it does | Status |
+|---|---|---|
+| [Pasal Khata](https://github.com/khemraj73-coder/pasal-khata) | Offline-first Nepali shop ledger for customer/supplier balances and transactions | Pilot preparation |
+| [Shuvam Recondition House](https://github.com/khemraj73-coder/shuvam-recondition-house) | Motorcycle recondition shop management | Private business deployment; contact for details |
+| [Nepali Translit](https://github.com/khemraj73-coder/nepali-translit) | Nepali transliteration tools | In development |
+| [Type-Mala](https://github.com/khemraj73-coder/Type-Mala) | Offline Nepali and English typing tutor | Preview |
+| [TRENDORA AI](https://github.com/khemraj73-coder/TRENDORA-AI) | AI-assisted content workflow platform | In development |
+
+### Services
+
+- Python desktop utilities and small business applications
+- Website and web-app development
+- Android app prototypes and testing
+- Bug fixing, packaging, GitHub Actions and release automation
+- Setup, customization and documentation for existing tools
+
+**Interested in a project?** Email [Khemraj73@gmail.com](mailto:Khemraj73@gmail.com) with the problem, desired features, platform and budget. I will confirm scope and feasibility before quoting. No guaranteed delivery or unsupported claims.
+
+### Support open-source work
+
+If a project is useful to you, please open an issue with feedback, contribute improvements, or consider supporting future maintenance through GitHub Sponsors when available.
+
+For the product roadmap and commercial-readiness plan, see [MONETIZATION_MASTER_PLAN.md](MONETIZATION_MASTER_PLAN.md).
