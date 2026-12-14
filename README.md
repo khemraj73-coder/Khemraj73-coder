@@ -165,6 +165,7 @@ I build practical software for small businesses, productivity and Nepali-languag
 |---|---|---|
 | [Pasal Khata](https://github.com/khemraj73-coder/pasal-khata) | Offline-first Nepali shop ledger for customer/supplier balances and transactions | Pilot preparation |
 | [Universal Retail ERP / RetailFlow ERP](https://github.com/khemraj73-coder/retailflow-erp) | Multi-platform POS, inventory, purchasing and retail operations for all shop categories | MVP foundation in development |
+| [Recondition House](https://github.com/khemraj73-coder/retailflow-erp/tree/main/apps/recondition-house) | Second-hand motorcycle/scooter trading, helmet stock, repair costs and staff management | Prototype in development |
 | [Shuvam Recondition House](https://github.com/khemraj73-coder/shuvam-recondition-house) | Motorcycle recondition shop management | Internal software for my own business; not a commercial product |
 | [Nepali Translit](https://github.com/khemraj73-coder/nepali-translit) | Nepali transliteration tools | In development |
 | [Type-Mala](https://github.com/khemraj73-coder/Type-Mala) | Offline Nepali and English typing tutor | Preview |
