@@ -16,7 +16,7 @@ These are planning targets, not forecasts or guaranteed earnings.
 | Stream | Initial target | How it earns |
 |---|---:|---|
 | Pasal Khata licenses | QAR 1,200 | Paid desktop/business edition |
-| Shuvam Recondition House setup + licenses | QAR 900 | Shop setup, onboarding, support |
+| Universal Retail ERP licenses and onboarding | QAR 900 | Retail software subscriptions, setup and support after commercial release |
 | Freelance development | QAR 1,200 | Fixed-scope app, automation, bug-fix work |
 | Customization/support | QAR 500 | Paid installation, migration and training |
 | GitHub Sponsors | QAR 200 | Voluntary recurring support |
@@ -45,11 +45,7 @@ Commercial gates before taking payment:
 - Publish a privacy policy, terms, refund policy, support contact and versioned changelog.
 - Use a payment provider/account that explicitly supports the seller's actual country, business status and settlement bank. Never collect card details directly.
 
-### 2. Shuvam Recondition House
-Target: recondition motorcycle dealers in Nepal.
-Offer paid installation, initial shop setup, data migration, staff onboarding and support. Before wider distribution, remove embedded private credentials from distributable binaries, rotate any exposed tokens, and review the private repository's release/download model. Do not distribute a binary containing a reusable secret.
-
-### 3. Freelance services
+### 2. Universal Retail ERP — second commercial product\nTarget: independent retailers across grocery, wholesale, fashion, electronics, hardware and general retail.\nOffer: a multi-platform POS, inventory, purchasing, supplier/customer, cashbook and reporting system. Start with a tightly scoped retail MVP, then validate pricing and support costs with pilot shops. It is a separate product from Shuvam Recondition House.\nCommercial gates: dedicated repository, secure tenant model, offline sync and recovery tests, signed platform releases, privacy/terms/support policies, and country-eligible payment provider verification. Do not claim tax, pharmacy or fiscal compliance without jurisdiction-specific review.\n\n### 3. Freelance services
 Offer only services that can be demonstrated by working repositories:
 - Python desktop utilities and business apps
 - Android app prototypes and QA
@@ -89,7 +85,7 @@ Consider premium features for Type-Mala and Nepali Translit only after the free 
 
 ### Days 61–90: repeatability
 - Improve onboarding, license management and customer support.
-- Start Shuvam dealer pilot after security review.
+- Expand Universal Retail ERP pilot only after the first commercial gates pass. Shuvam Recondition House remains an internal tool for the owner’s own motorcycle business and is not part of the commercial product portfolio.
 - Apply for GitHub Sponsors if eligible.
 - Review actual revenue, costs, refunds, support burden and conversion monthly.
 
