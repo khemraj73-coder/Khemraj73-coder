@@ -45,7 +45,13 @@ Commercial gates before taking payment:
 - Publish a privacy policy, terms, refund policy, support contact and versioned changelog.
 - Use a payment provider/account that explicitly supports the seller's actual country, business status and settlement bank. Never collect card details directly.
 
-### 2. Universal Retail ERP — second commercial product\nTarget: independent retailers across grocery, wholesale, fashion, electronics, hardware and general retail.\nOffer: a multi-platform POS, inventory, purchasing, supplier/customer, cashbook and reporting system. Start with a tightly scoped retail MVP, then validate pricing and support costs with pilot shops. It is a separate product from Shuvam Recondition House.\nCommercial gates: dedicated repository, secure tenant model, offline sync and recovery tests, signed platform releases, privacy/terms/support policies, and country-eligible payment provider verification. Do not claim tax, pharmacy or fiscal compliance without jurisdiction-specific review.\n\n### 3. Freelance services
+### 2. Universal Retail ERP — second commercial product\nTarget: independent retailers across grocery, wholesale, fashion, electronics, hardware and general retail.\nOffer: a multi-platform POS, inventory, purchasing, supplier/customer, cashbook and reporting system. Start with a tightly scoped retail MVP, then validate pricing and support costs with pilot shops. It is a separate product from Shuvam Recondition House.\nCommercial gates: dedicated repository, secure tenant model, offline sync and recovery tests, signed platform releases, privacy/terms/support policies, and country-eligible payment provider verification. Do not claim tax, pharmacy or fiscal compliance without jurisdiction-specific review.\n\n### 3. Recondition House — specialist second-hand vehicle and helmet business product
+Target: independent recondition motorcycle/scooter dealers and helmet retailers in Nepal and other validated markets.
+Positioning: individually tracked used vehicles, purchase/seller records, chassis/engine/registration identifiers, refurbishment costs, helmet SKU inventory, sales, customer dues, staff roles, attendance and payroll.
+The owner's Shuvam Recondition House remains private software for the owner's own business. Recondition House is a separate product intended for other businesses.
+Commercial gates: persistent data, tenant/branch isolation, secure authentication, server-side role permissions, audit log, vehicle-document privacy controls, invoice/payment workflows, backup/restore, platform installers and real-shop pilot acceptance. Do not claim ownership verification, roadworthiness or local legal compliance without appropriate professional review.
+
+### 4. Freelance services
 Offer only services that can be demonstrated by working repositories:
 - Python desktop utilities and business apps
 - Android app prototypes and QA
@@ -55,10 +61,10 @@ Offer only services that can be demonstrated by working repositories:
 
 Start with small, fixed-scope jobs. Agree on scope, acceptance criteria, price, delivery date and payment milestones in writing.
 
-### 4. Open-source sponsorship
+### 5. Open-source sponsorship
 Apply to GitHub Sponsors only after the public profile, project descriptions, sponsorship tiers, bank/tax details and two-factor authentication are ready. GitHub's published supported-region list includes Qatar, but the residence and payout-bank region must match. Eligibility and approval are not guaranteed.
 
-### 5. Premium editions
+### 6. Premium editions
 Consider premium features for Type-Mala and Nepali Translit only after the free editions are stable, documented and have real users. Do not paywall core accessibility, safety, or basic interoperability features.
 
 ## 90-day execution roadmap
@@ -85,7 +91,7 @@ Consider premium features for Type-Mala and Nepali Translit only after the free 
 
 ### Days 61–90: repeatability
 - Improve onboarding, license management and customer support.
-- Expand Universal Retail ERP pilot only after the first commercial gates pass. Shuvam Recondition House remains an internal tool for the owner’s own motorcycle business and is not part of the commercial product portfolio.
+- Expand Universal Retail ERP and Recondition House pilots only after their security, backup and release gates pass. Shuvam Recondition House remains an internal tool for the owner’s own motorcycle business and is not part of the commercial product portfolio.
 - Apply for GitHub Sponsors if eligible.
 - Review actual revenue, costs, refunds, support burden and conversion monthly.
 
