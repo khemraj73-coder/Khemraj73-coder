@@ -194,3 +194,11 @@ I build practical software for small businesses, productivity and Nepali-languag
 If a project is useful to you, please open an issue with feedback, contribute improvements, or consider supporting future maintenance through GitHub Sponsors when available.
 
 For the product roadmap and commercial-readiness plan, see [MONETIZATION_MASTER_PLAN.md](MONETIZATION_MASTER_PLAN.md).
+
+---
+
+## 🛠️ Engineering Standards
+
+I maintain a shared engineering standard for my software portfolio, covering technology selection, project architecture, database design, security, testing, releases and AI-assisted development.
+
+**[View Khemraj73-coder Engineering Standards](engineering-standards/README.md)**
