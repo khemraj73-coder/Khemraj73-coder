@@ -157,6 +157,14 @@ I believe the future belongs to curious minds who are willing to learn, experime
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:312E81,100:0F172A&height=120&section=footer" width="100%"/>
 
 
+## 🧭 Engineering Standards
+
+My active projects follow a project-specific engineering standard covering technology choices, architecture, security, testing, and release quality. SHUVAM PRO is maintained separately and is excluded from this shared standard.
+
+📘 [Read the Khemraj73-coder Master Engineering Standard](ENGINEERING_STANDARD.md)
+
+---
+
 ## 💼 Products & Services
 
 I build practical software for small businesses, productivity and Nepali-language users. Selected projects:
