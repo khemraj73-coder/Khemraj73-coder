@@ -91,7 +91,7 @@ const khem = {
 <tr>
 <td width="50%" valign="top">
 <h3>🏔️ <a href="https://github.com/khemraj73-coder/HIMAL-OS">HIMAL OS</a></h3>
-<img src="https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/release-v0.3.2-FF8A5B?style=flat-square" /> <img src="https://img.shields.io/badge/updated-2026--12--29-1B1F4B?style=flat-square" /><br/>
+<img src="https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/release-v0.3.1-FF8A5B?style=flat-square" /> <img src="https://img.shields.io/badge/updated-2026--12--29-1B1F4B?style=flat-square" /><br/>
 <sub>HIMAL OS - Light as Windows 7, ready like Windows 11. An open-source lightweight desktop OS project.</sub><br/>
 
 <b><a href="https://github.com/khemraj73-coder/HIMAL-OS">Code</a> · <a href="https://github.com/khemraj73-coder/HIMAL-OS/releases/latest">Download</a></b>
@@ -138,7 +138,7 @@ const khem = {
 </tr>
 </table>
 
-<sub>🔄 This list updates itself whenever a new public project appears · last sync 2026-12-30 05:24 UTC</sub>
+<sub>🔄 This list updates itself whenever a new public project appears · last sync 2026-12-30 05:26 UTC</sub>
 <!-- PROJECTS:END -->
 
 ## 🛠️ How every KRB app is built
