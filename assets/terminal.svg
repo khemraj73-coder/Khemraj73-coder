@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 454" width="900" height="454">
+<style>.l{opacity:0;animation:t .35s ease-out forwards}@keyframes t{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:16px}</style>
+<rect width="900" height="454" rx="18" fill="#0B0F2A"/>
+<rect width="900" height="40" rx="18" fill="#1B1F4B"/><rect y="22" width="900" height="18" fill="#1B1F4B"/>
+<circle cx="28" cy="20" r="7" fill="#FF5F57"/><circle cx="52" cy="20" r="7" fill="#FEBC2E"/><circle cx="76" cy="20" r="7" fill="#28C840"/>
+<text x="450" y="26" text-anchor="middle" fill="#9AA4FF" style="font-size:14px">krb@himalaya: ~</text>
+<text class="l" x="28" y="72" fill="#FFD58A" style="animation-delay:0.40s">$ krb ls --projects --user khemraj73-coder</text>
+<text class="l" y="98" style="animation-delay:0.68s"><tspan x="28">🏁</tspan><tspan x="60" fill="#D9DCFF">Type-Mala</tspan><tspan x="420" fill="#9AA4FF">JavaScript</tspan><tspan x="580" fill="#FFB347">v0.4.0</tspan><tspan x="700" fill="#7CF29A">● ready</tspan></text>
+<text class="l" y="124" style="animation-delay:0.96s"><tspan x="28">🔤</tspan><tspan x="60" fill="#D9DCFF">nepali-translit</tspan><tspan x="420" fill="#9AA4FF">JavaScript</tspan><tspan x="580" fill="#FFB347">v1.3.0</tspan><tspan x="700" fill="#7CF29A">● ready</tspan></text>
+<text class="l" y="150" style="animation-delay:1.24s"><tspan x="28">⌨️</tspan><tspan x="60" fill="#D9DCFF">nepali-translit-keyboard</tspan><tspan x="420" fill="#9AA4FF">JavaScript</tspan><tspan x="580" fill="#FFB347">v0.3.0</tspan><tspan x="700" fill="#7CF29A">● ready</tspan></text>
+<text class="l" y="176" style="animation-delay:1.52s"><tspan x="28">⚡</tspan><tspan x="60" fill="#D9DCFF">KRB-DOWNLOADER</tspan><tspan x="420" fill="#9AA4FF">Python</tspan><tspan x="580" fill="#FFB347">v0.5.0</tspan><tspan x="700" fill="#7CF29A">● ready</tspan></text>
+<text class="l" y="202" style="animation-delay:1.80s"><tspan x="28">🗓️</tspan><tspan x="60" fill="#D9DCFF">krb-nepali-patro</tspan><tspan x="420" fill="#9AA4FF">JavaScript</tspan><tspan x="580" fill="#FFB347">v0.8.0</tspan><tspan x="700" fill="#7CF29A">● ready</tspan></text>
+<text class="l" y="228" style="animation-delay:2.08s"><tspan x="28">🧒</tspan><tspan x="60" fill="#D9DCFF">barnamala-sikai</tspan><tspan x="420" fill="#9AA4FF">JavaScript</tspan><tspan x="580" fill="#FFB347">v0.5.0</tspan><tspan x="700" fill="#7CF29A">● ready</tspan></text>
+<text class="l" y="254" style="animation-delay:2.36s"><tspan x="28">🏔️</tspan><tspan x="60" fill="#D9DCFF">HIMAL-OS</tspan><tspan x="420" fill="#9AA4FF">HTML</tspan><tspan x="580" fill="#FFB347">v0.3.2</tspan><tspan x="700" fill="#7CF29A">● ready</tspan></text>
+<text class="l" y="280" style="animation-delay:2.64s"><tspan x="28">🪟</tspan><tspan x="60" fill="#D9DCFF">KRB-W10-PE</tspan><tspan x="420" fill="#9AA4FF">PowerShell</tspan><tspan x="580" fill="#FFB347">v1.1.0</tspan><tspan x="700" fill="#7CF29A">● ready</tspan></text>
+<text class="l" y="306" style="animation-delay:2.92s"><tspan x="28">🎬</tspan><tspan x="60" fill="#D9DCFF">himal-video-player</tspan><tspan x="420" fill="#9AA4FF">Dart</tspan><tspan x="580" fill="#FFB347">v1.3.0</tspan><tspan x="700" fill="#7CF29A">● ready</tspan></text>
+<text class="l" y="332" style="animation-delay:3.20s"><tspan x="28">📒</tspan><tspan x="60" fill="#D9DCFF">pasal-khata</tspan><tspan x="420" fill="#9AA4FF">Kotlin</tspan><tspan x="580" fill="#FFB347">v0.3.0</tspan><tspan x="700" fill="#7CF29A">● ready</tspan></text>
+<text class="l" y="358" style="animation-delay:3.48s"><tspan x="28">🏬</tspan><tspan x="60" fill="#D9DCFF">retailflow-erp</tspan><tspan x="420" fill="#9AA4FF">JavaScript</tspan><tspan x="580" fill="#FFB347">v0.2.0</tspan><tspan x="700" fill="#7CF29A">● ready</tspan></text>
+<text class="l" y="384" style="animation-delay:3.76s"><tspan x="28">⚙️</tspan><tspan x="60" fill="#D9DCFF">OPSFLOW</tspan><tspan x="420" fill="#9AA4FF">TypeScript</tspan><tspan x="580" fill="#FFB347">v0.2.0</tspan><tspan x="700" fill="#7CF29A">● ready</tspan></text>
+<text class="l" x="28" y="410" fill="#7CF29A" style="animation-delay:4.04s">✔ 12 projects · offline-first · Nepali + English</text>
+<rect class="c" x="28" y="420" width="10" height="18" fill="#FFD58A"/>
+</svg>

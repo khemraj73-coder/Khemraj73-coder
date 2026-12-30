@@ -61,7 +61,7 @@
 <text class="fade d3" x="70" y="210" fill="#D9DCFF" font-size="24" font-weight="500">Nepali-first apps for Windows · macOS · Linux · Web · Android · iOS</text>
 <g class="fade d4">
 <rect x="70" y="232" rx="18" width="280" height="40" fill="#ffffff" fill-opacity=".1" stroke="#FFD58A" stroke-opacity=".6"/>
-<text x="210" y="259" text-anchor="middle" fill="#FFE7A3" font-size="18" font-weight="700" letter-spacing="3">KRB · SHIPS DAILY</text>
+<text x="210" y="259" text-anchor="middle" fill="#FFE7A3" font-size="18" font-weight="700" letter-spacing="3">KRB · BUILDER</text>
 <rect x="364" y="232" rx="18" width="240" height="40" fill="#ffffff" fill-opacity=".1" stroke="#9AA4FF" stroke-opacity=".6"/>
 <text x="484" y="259" text-anchor="middle" fill="#E3E6FF" font-size="18" font-weight="600">Offline · Private · Free</text>
 </g>
