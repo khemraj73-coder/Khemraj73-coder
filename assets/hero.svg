@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#070B1F"/><stop offset=".55" stop-color="#1B1F4B"/><stop offset="1" stop-color="#5B2A6E"/>
+</linearGradient>
+<radialGradient id="sun" cx=".5" cy=".5" r=".5">
+<stop offset="0" stop-color="#FFE7A3"/><stop offset=".45" stop-color="#FFB347"/><stop offset="1" stop-color="#FF6B3D" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A3F7A"/><stop offset="1" stop-color="#151938"/></linearGradient>
+<linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22264F"/><stop offset="1" stop-color="#0A0D22"/></linearGradient>
+<linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#FFD58A"/><stop offset="1" stop-color="#FF8A5B"/>
+</linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="clip"><rect width="1200" height="420" rx="28"/></clipPath>
+<style>
+.star{animation:tw 3s ease-in-out infinite}
+.s2{animation-delay:1s}.s3{animation-delay:2s}
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+.sun{animation:rise 6s ease-out forwards}
+@keyframes rise{from{transform:translateY(120px);opacity:0}to{transform:translateY(0);opacity:1}}
+.glow{animation:pulse 4s ease-in-out infinite;transform-origin:860px 300px}
+@keyframes pulse{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:.9;transform:scale(1.08)}}
+.fade{opacity:0;animation:in 1.2s ease-out forwards}
+.d1{animation-delay:.3s}.d2{animation-delay:1s}.d3{animation-delay:1.7s}.d4{animation-delay:2.4s}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.cloud{animation:drift 40s linear infinite}
+.c2{animation-duration:60s}
+@keyframes drift{from{transform:translateX(-300px)}to{transform:translateX(1300px)}}
+.sh{animation:sweep 5s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-500px)}60%,100%{transform:translateX(900px)}}
+.flag{animation:wave 2.4s ease-in-out infinite;transform-origin:1052px 222px}
+@keyframes wave{0%,100%{transform:skewY(0)}50%{transform:skewY(-6deg)}}
+</style>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="420" fill="url(#sky)"/>
+<g fill="#fff">
+<circle class="star" cx="80" cy="50" r="1.6"/><circle class="star s2" cx="190" cy="110" r="1.2"/><circle class="star s3" cx="320" cy="40" r="1.8"/>
+<circle class="star" cx="460" cy="90" r="1.1"/><circle class="star s2" cx="600" cy="30" r="1.5"/><circle class="star s3" cx="700" cy="120" r="1.2"/>
+<circle class="star" cx="980" cy="60" r="1.6"/><circle class="star s2" cx="1120" cy="40" r="1.3"/><circle class="star s3" cx="1160" cy="150" r="1.1"/>
+<circle class="star" cx="540" cy="160" r="1"/><circle class="star s3" cx="260" cy="180" r="1"/><circle class="star s2" cx="40" cy="170" r="1.3"/>
+</g>
+<circle class="glow" cx="860" cy="300" r="190" fill="url(#sun)"/>
+<g class="sun"><circle cx="860" cy="300" r="62" fill="#FFC86B"/></g>
+<g fill="#fff" opacity=".08">
+<ellipse class="cloud" cx="0" cy="150" rx="140" ry="18"/>
+<ellipse class="cloud c2" cx="-200" cy="200" rx="200" ry="22"/>
+</g>
+<g transform="translate(0 90)"><path d="M0 330 L120 250 L190 290 L300 190 L380 260 L470 200 L560 280 L640 230 L760 300 L860 210 L960 290 L1060 220 L1200 300 L1200 420 L0 420Z" fill="url(#m1)"/>
+<path d="M300 190 L330 215 L310 212 L295 228 L285 205Z M860 210 L888 236 L868 232 L852 246 L842 224Z M1060 220 L1085 242 L1068 240 L1055 252 L1046 232Z" fill="#E8ECFF" opacity=".85"/>
+<path d="M0 370 L150 300 L260 350 L400 290 L520 350 L680 300 L820 360 L980 310 L1100 350 L1200 320 L1200 420 L0 420Z" fill="url(#m2)"/>
+</g><line x1="1052" y1="222" x2="1052" y2="312" stroke="#cfd3ff" stroke-width="2"/>
+<g class="flag"><path d="M1053 222 L1090 242 L1066 242 L1090 266 L1053 266Z" fill="#DC143C" stroke="#003893" stroke-width="3"/></g>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<text class="fade d1" x="70" y="92" fill="#FFD58A" font-size="24" font-weight="600" letter-spacing="6">नमस्ते · NAMASTE</text>
+<text class="fade d2" x="66" y="168" fill="url(#txt)" font-size="74" font-weight="800" letter-spacing="2">KHEMRAJ BHATTARAI</text>
+<rect class="sh" x="0" y="103" width="220" height="80" fill="url(#shine)" opacity=".5"/>
+<text class="fade d3" x="70" y="210" fill="#D9DCFF" font-size="24" font-weight="500">Nepali-first apps for Windows · macOS · Linux · Web · Android · iOS</text>
+<g class="fade d4">
+<rect x="70" y="232" rx="18" width="280" height="40" fill="#ffffff" fill-opacity=".1" stroke="#FFD58A" stroke-opacity=".6"/>
+<text x="210" y="259" text-anchor="middle" fill="#FFE7A3" font-size="18" font-weight="700" letter-spacing="3">KRB · SHIPS DAILY</text>
+<rect x="364" y="232" rx="18" width="240" height="40" fill="#ffffff" fill-opacity=".1" stroke="#9AA4FF" stroke-opacity=".6"/>
+<text x="484" y="259" text-anchor="middle" fill="#E3E6FF" font-size="18" font-weight="600">Offline · Private · Free</text>
+</g>
+</g>
+</g>
+</svg>

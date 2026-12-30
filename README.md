@@ -1,153 +1,127 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:0B1020,45:172554,100:6D28D9&text=KHEMRAJ%20BHATTARAI&fontSize=46&fontColor=FFFFFF&fontAlignY=42&desc=AI-POWERED%20BUILDER%20%E2%80%A2%20VIBE%20CODER%20%E2%80%A2%20PRODUCT%20MAKER&descSize=14&descAlignY=62&animation=fadeIn" />
+<img width="100%" src="assets/hero.svg" alt="Khemraj Bhattarai — Nepali-first apps" />
 
-<br/>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2800&pause=900&color=FFB347&center=true&vCenter=true&width=720&lines=%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%AC%E0%A4%A8%E0%A5%87%E0%A4%95%E0%A4%BE+%E0%A4%8F%E0%A4%AA%E0%A4%B9%E0%A4%B0%E0%A5%82%2C+%E0%A4%B8%E0%A4%AC%E0%A5%88%E0%A4%95%E0%A4%BE+%E0%A4%B2%E0%A4%BE%E0%A4%97%E0%A4%BF;6+apps+%C2%B7+6+platforms+%C2%B7+a+new+release+every+day;Offline-first.+Private.+No+ads.+No+tracking.;AI-powered+builder+%C2%B7+Vibe+coder+%C2%B7+Product+maker" alt="typing" /></a>
 
-<a href="https://github.com/Khemraj73-coder"><img src="https://img.shields.io/badge/GitHub-Khemraj73--coder-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="mailto:khemraj73@gmail.com"><img src="https://img.shields.io/badge/Let's%20Talk-Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=Khemraj73-coder&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" />
-
-<br/><br/>
-
-### I turn ambitious ideas into useful digital products — with AI, curiosity, and relentless iteration.
-
-[Explore Projects](https://github.com/Khemraj73-coder?tab=repositories) · [Engineering Standards](ENGINEERING_STANDARD.md) · [Get in Touch](mailto:khemraj73@gmail.com)
+<a href="mailto:khemraj73@gmail.com"><img src="https://img.shields.io/badge/Email-khemraj73@gmail.com-FF8A5B?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/khemraj73-coder?tab=repositories"><img src="https://img.shields.io/badge/Apps-13%20repos-6D28D9?style=for-the-badge&logo=github&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=khemraj73-coder&style=for-the-badge&color=1B1F4B&label=PROFILE+VIEWS" />
 
 </div>
 
----
+## 🏔️ नमस्ते, म खेमराज
 
-## 👋 The person behind the projects
+**EN —** I'm **Khemraj Bhattarai (KRB)**, an AI-powered builder from Nepal 🇳🇵. I make **Nepali-first, offline-first apps** that run everywhere — Windows, macOS, Linux, Web, Android and iOS — and I ship a new release of each one **every single day**.
 
-I'm **Khemraj Bhattarai**, an independent, AI-powered builder focused on creating practical software that solves real problems.
+**ने —** म नेपाली प्रयोगकर्ताका लागि सजिलो, छिटो र इन्टरनेटबिना पनि चल्ने एपहरू बनाउँछु। हरेक दिन नयाँ सुधार, नयाँ संस्करण।
 
-My path is a little different: I'm a **Vibe Coder**. I combine clear problem-solving, product thinking, AI-assisted development, and hands-on testing to take an idea from a rough concept to a working application. I don't pretend to know everything — I learn by building, checking, improving, and shipping.
+```js
+const khem = {
+  brand:     "KRB · Khemraj Bhattarai",
+  languages: ["नेपाली", "English"],
+  builds:    ["Nepali calendar", "Devanagari keyboard", "typing tutor", "kids learning", "download manager"],
+  promise:   ["offline-first", "no ads", "no tracking", "auto-update", "fits every screen"],
+  ships:     "daily",
+};
+```
 
-I’m especially interested in software that makes everyday work simpler for small businesses, teams, and Nepali-language users.
+## 🚀 KRB Apps — live releases
 
-- 🧠 **Mindset:** Think like a product builder. Learn like a developer. Improve like an engineer.
-- 🛠️ **Approach:** Plan → prototype → build → test → refine → release.
-- 🌏 **Focus:** Useful apps, business software, automation, and accessible digital tools.
-- 📈 **Goal:** Build dependable products with thoughtful design and real-world value.
-
-## ⚡ What I work on
-
+<div align="center">
 <table>
+<tr><th>App</th><th>के गर्छ / What it does</th><th>Latest</th><th>Get it</th></tr>
 <tr>
-<td width="50%" valign="top">
-
-### 🧾 Business software
-Offline-first tools, ledgers, inventory, POS workflows, and operations software for real businesses.
-
-### 🌐 Web & applications
-Responsive websites, desktop utilities, cross-platform concepts, and practical user experiences.
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 AI-powered workflows
-AI-assisted development, intelligent features, automation, and experiments that improve productivity.
-
-### 🇳🇵 Nepali digital products
-Software that supports Nepali users, local workflows, bilingual experiences, and offline access.
-
-</td>
+<td><a href="https://github.com/khemraj73-coder/krb-nepali-patro"><b>🗓️ KRB Nepali Patro</b></a></td>
+<td>बिक्रम सम्बत पात्रो: तिथि, पर्व, BS⇄AD, रिमाइन्डर — offline</td>
+<td align="center"><a href="https://github.com/khemraj73-coder/krb-nepali-patro/releases/latest"><img src="https://img.shields.io/github/v/release/khemraj73-coder/krb-nepali-patro?style=flat-square&label=&color=FF8A5B" /></a><br/><img src="https://img.shields.io/github/release-date/khemraj73-coder/krb-nepali-patro?style=flat-square&label=&color=6D28D9" /></td>
+<td align="center"><a href="https://github.com/khemraj73-coder/krb-nepali-patro/releases/latest"><img src="https://img.shields.io/badge/Download-.exe·.dmg·.apk-1B1F4B?style=flat-square&logo=github" /></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/khemraj73-coder/nepali-translit"><b>🔤 Nepali Translit</b></a></td>
+<td>Roman → देवनागरी engine: <i>ma ghar jaanchu → म घर जान्छु</i></td>
+<td align="center"><a href="https://github.com/khemraj73-coder/nepali-translit/releases/latest"><img src="https://img.shields.io/github/v/release/khemraj73-coder/nepali-translit?style=flat-square&label=&color=FF8A5B" /></a><br/><img src="https://img.shields.io/github/release-date/khemraj73-coder/nepali-translit?style=flat-square&label=&color=6D28D9" /></td>
+<td align="center"><a href="https://github.com/khemraj73-coder/nepali-translit/releases/latest"><img src="https://img.shields.io/badge/Download-.exe·.dmg·.apk-1B1F4B?style=flat-square&logo=github" /></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/khemraj73-coder/nepali-translit-keyboard"><b>⌨️ Nepali Keyboard</b></a></td>
+<td>Roman मा टाइप, देवनागरी तुरुन्तै · no internet, no tracking</td>
+<td align="center"><a href="https://github.com/khemraj73-coder/nepali-translit-keyboard/releases/latest"><img src="https://img.shields.io/github/v/release/khemraj73-coder/nepali-translit-keyboard?style=flat-square&label=&color=FF8A5B" /></a><br/><img src="https://img.shields.io/github/release-date/khemraj73-coder/nepali-translit-keyboard?style=flat-square&label=&color=6D28D9" /></td>
+<td align="center"><a href="https://github.com/khemraj73-coder/nepali-translit-keyboard/releases/latest"><img src="https://img.shields.io/badge/Download-.exe·.dmg·.apk-1B1F4B?style=flat-square&logo=github" /></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/khemraj73-coder/Type-Mala"><b>🏁 Type-Mala</b></a></td>
+<td>नेपाली/अङ्ग्रेजी typing tutor: WPM, heatmap, games, certificate</td>
+<td align="center"><a href="https://github.com/khemraj73-coder/Type-Mala/releases/latest"><img src="https://img.shields.io/github/v/release/khemraj73-coder/Type-Mala?style=flat-square&label=&color=FF8A5B" /></a><br/><img src="https://img.shields.io/github/release-date/khemraj73-coder/Type-Mala?style=flat-square&label=&color=6D28D9" /></td>
+<td align="center"><a href="https://github.com/khemraj73-coder/Type-Mala/releases/latest"><img src="https://img.shields.io/badge/Download-.exe·.dmg·.apk-1B1F4B?style=flat-square&logo=github" /></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/khemraj73-coder/barnamala-sikai"><b>🧒 बर्णमाला सिकाइ</b></a></td>
+<td>बालबालिकाका लागि वर्णमाला, अंक, क्विज, लेखाइ अभ्यास</td>
+<td align="center"><a href="https://github.com/khemraj73-coder/barnamala-sikai/releases/latest"><img src="https://img.shields.io/github/v/release/khemraj73-coder/barnamala-sikai?style=flat-square&label=&color=FF8A5B" /></a><br/><img src="https://img.shields.io/github/release-date/khemraj73-coder/barnamala-sikai?style=flat-square&label=&color=6D28D9" /></td>
+<td align="center"><a href="https://github.com/khemraj73-coder/barnamala-sikai/releases/latest"><img src="https://img.shields.io/badge/Download-.exe·.dmg·.apk-1B1F4B?style=flat-square&logo=github" /></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/khemraj73-coder/KRB-DOWNLOADER"><b>⚡ KRB Downloader</b></a></td>
+<td>Multi-connection, resumable download manager · NE/EN/HI</td>
+<td align="center"><a href="https://github.com/khemraj73-coder/KRB-DOWNLOADER/releases/latest"><img src="https://img.shields.io/github/v/release/khemraj73-coder/KRB-DOWNLOADER?style=flat-square&label=&color=FF8A5B" /></a><br/><img src="https://img.shields.io/github/release-date/khemraj73-coder/KRB-DOWNLOADER?style=flat-square&label=&color=6D28D9" /></td>
+<td align="center"><a href="https://github.com/khemraj73-coder/KRB-DOWNLOADER/releases/latest"><img src="https://img.shields.io/badge/Download-.exe·.dmg·.apk-1B1F4B?style=flat-square&logo=github" /></a></td>
 </tr>
 </table>
 
-## 🧰 My toolkit
-
-<div align="center">
-
-**AI & assisted development**
-
-<img src="https://img.shields.io/badge/ChatGPT-111827?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude-111827?style=for-the-badge&logo=anthropic&logoColor=D97757" />
-<img src="https://img.shields.io/badge/Cursor-111827?style=for-the-badge&logo=cursor&logoColor=white" />
-
-<br/><br/>
-
-**Languages, platforms & tools I use and explore**
-
-<img src="https://skillicons.dev/icons?i=python,rust,html,css,js,sqlite,vscode,git,github&perline=9" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Continuous%20Learning-In%20Progress-2563EB?style=flat-square" />
-
+<sub>Every app ships direct files — <b>.exe · .dmg · .AppImage · .deb · .apk · .ipa</b> — with an in-app update popup when a new version lands.</sub>
 </div>
 
-I choose technologies based on the needs of each project rather than forcing every idea into the same stack. My current learning interests include software architecture, Python, Rust, web development, databases, testing, deployment, and AI integration.
+<details>
+<summary><b>🧪 More projects in the lab</b></summary>
 
-## 🚀 Selected projects
-
-I build across business productivity, education, language tools, and AI-assisted workflows. Here are some projects from my GitHub workspace:
+<br/>
 
 | Project | What it is |
 |---|---|
-| [Pasal Khata](https://github.com/khemraj73-coder/pasal-khata) | An offline-first ledger concept for Nepali shops, customer accounts, and day-to-day transactions. |
-| [RetailFlow ERP](https://github.com/khemraj73-coder/retailflow-erp) | A broader retail operations platform covering POS, inventory, purchasing, and shop workflows. |
-| [Recondition House](https://github.com/khemraj73-coder/retailflow-erp/tree/main/apps/recondition-house) | Software concept for second-hand motorcycle and scooter sales, stock, costs, and staff operations. |
-| [Shuvam Recondition House](https://github.com/khemraj73-coder/shuvam-recondition-house) | A dedicated recondition-shop management project. |
-| [Type-Mala](https://github.com/khemraj73-coder/Type-Mala) | A Nepali and English typing tutor focused on learning and practice. |
-| [Barnamala Sikai](https://github.com/khemraj73-coder/barnamala-sikai) | A child-friendly Nepali learning experience designed for accessible use. |
-| [Nepali Translit](https://github.com/khemraj73-coder/nepali-translit) | Tools and experiments for Nepali transliteration. |
-| [TRENDORA AI](https://github.com/khemraj73-coder/TRENDORA-AI) | An AI-assisted content workflow platform concept. |
+| [🎬 HIMAL Video Player](https://github.com/khemraj73-coder/himal-video-player) | Cross-platform video player, every format & HDR (Flutter) |
+| [🖥️ HIMAL OS](https://github.com/khemraj73-coder/HIMAL-OS) | Lightweight desktop OS concept — light as Win 7, ready like Win 11 |
+| [🪟 KRB-W10-PE](https://github.com/khemraj73-coder/KRB-W10-PE) | Performance-tuned Windows 10 personal edition |
+| [📒 Pasal Khata](https://github.com/khemraj73-coder/pasal-khata) | Offline khata & bookkeeping for Nepali shops (Kotlin) |
+| [🏬 RetailFlow ERP](https://github.com/khemraj73-coder/retailflow-erp) | POS, inventory, purchasing for retail |
+| [⚙️ OPSFLOW](https://github.com/khemraj73-coder/OPSFLOW) | Operations workflow platform (TypeScript) |
+| [🏍️ Shuvam Recondition House](https://github.com/khemraj73-coder/shuvam-recondition-house) | Recondition-shop app & website |
+
+</details>
+
+## 🛠️ How every KRB app is built
 
 <div align="center">
 
-<a href="https://github.com/Khemraj73-coder?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-Explore%20my%20work-2563EB?style=for-the-badge&logo=github&logoColor=white" /></a>
+<img src="https://skillicons.dev/icons?i=js,html,css,electron,kotlin,flutter,python,rust,powershell,githubactions,git,vscode&perline=12" />
 
 </div>
 
-## 🧭 How I build
+| ⚡ Fast | 📴 Offline | 🔄 Auto-update | 📱 Fits every screen | 🔒 Private |
+|:-:|:-:|:-:|:-:|:-:|
+| startup measured & cut | works with no internet | popup on new release | 360 px → 4K, no overflow | no telemetry, no ads |
 
-Good software is more than a nice interface. I aim to make every project useful, understandable, and maintainable.
+**Pipeline:** plan → build → test on 4 screen sizes → CI green → release with Nepali + English notes → repeat tomorrow. 📘 [Engineering Standards](ENGINEERING_STANDARD.md)
 
-| Principle | What it means in practice |
-|---|---|
-| **User-first** | Start with the real problem and the people using the product. |
-| **Fit-for-purpose technology** | Choose the stack and architecture that suit the product. |
-| **Security & privacy** | Treat data protection and safe defaults as core requirements. |
-| **Test before release** | Verify important workflows, handle errors, and fix regressions. |
-| **Reliable delivery** | Document setup, backups, deployment, and release steps. |
-| **Continuous improvement** | Prefer measurable progress over flashy but unfinished features. |
-
-📘 **[Read my Engineering Standards](ENGINEERING_STANDARD.md)**
-
-## 📊 My GitHub activity
+## 📈 Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Khemraj73-coder&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Khemraj73-coder&layout=compact&hide_border=true&theme=tokyonight" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=khemraj73-coder&bg_color=0B0F2A&color=FFD58A&line=FF8A5B&point=FFFFFF&area=true&area_color=6D28D9&hide_border=true&custom_title=KRB%20%C2%B7%20daily%20shipping" />
 
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Khemraj73-coder&hide_border=true&theme=tokyonight" />
+<img width="70%" src="https://streak-stats.demolab.com?user=khemraj73-coder&background=0B0F2A&ring=FF8A5B&fire=FFB347&currStreakLabel=FFD58A&sideLabels=D9DCFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9AA4FF&stroke=1B1F4B&hide_border=true" />
 
 </div>
 
-## 🌱 Always learning. Always building.
-
-I believe you don't need to have every answer before you begin. Start with a meaningful problem, stay curious, use the tools available, and keep improving the result.
-
 <div align="center">
 
-### “Ideas are the beginning. Building is the learning. Shipping is the proof.”
-
-<br/>
-
-**Have an idea, feedback, or a project in mind?**
-
-<a href="mailto:khemraj73@gmail.com"><img src="https://img.shields.io/badge/CONTACT%20ME-khemraj73%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/Khemraj73-coder"><img src="https://img.shields.io/badge/FOLLOW%20ON%20GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+### “विचारले सुरु हुन्छ, बनाउँदा सिकिन्छ, रिलिजले प्रमाणित हुन्छ।”
+<sub>Ideas are the beginning. Building is the learning. Shipping is the proof.</sub>
 
 <br/><br/>
 
-If something here is useful, explore a repository, share feedback, or contribute. Every thoughtful suggestion helps a project get better.
+<a href="mailto:khemraj73@gmail.com"><img src="https://img.shields.io/badge/Say%20Namaste-khemraj73@gmail.com-FF8A5B?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:6D28D9,55:172554,100:0B1020" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:6D28D9,55:1B1F4B,100:070B1F" />
 
 </div>
