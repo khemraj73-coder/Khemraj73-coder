@@ -168,10 +168,7 @@ const khem = {
 ## 🐍 Contribution snake
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/khemraj73-coder/Khemraj73-coder/output/github-snake-dark.svg" />
-  <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/khemraj73-coder/Khemraj73-coder/output/github-snake.svg" />
-</picture>
+<img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/khemraj73-coder/Khemraj73-coder/output/github-snake-dark.svg?v=20261230" />
 </div>
 
 <div align="center">
