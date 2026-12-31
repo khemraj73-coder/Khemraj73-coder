@@ -43,7 +43,7 @@ const khem = {
 <tr>
 <td width="50%" valign="top">
 <h3>⚡ <a href="https://github.com/khemraj73-coder/KRB-DOWNLOADER">KRB DOWNLOADER</a></h3>
-<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/release-v0.5.0-FF8A5B?style=flat-square" /> <img src="https://img.shields.io/badge/updated-2026--12--30-1B1F4B?style=flat-square" /><br/>
+<img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/release-v0.5.0-FF8A5B?style=flat-square" /> <img src="https://img.shields.io/badge/updated-2026--12--31-1B1F4B?style=flat-square" /><br/>
 <sub>Fast, beautiful, easy-to-use download manager for Windows. Multi-connection resumable downloads with live speed, themes and multi-language support (Nepali, English, Hi…</sub><br/>
 
 <b><a href="https://github.com/khemraj73-coder/KRB-DOWNLOADER">Code</a> · <a href="https://github.com/khemraj73-coder/KRB-DOWNLOADER/releases/latest">Download</a></b>
@@ -138,7 +138,7 @@ const khem = {
 </tr>
 </table>
 
-<sub>🔄 This list updates itself whenever a new public project appears · last sync 2026-12-31 02:50 UTC</sub>
+<sub>🔄 This list updates itself whenever a new public project appears · last sync 2026-12-31 09:51 UTC</sub>
 <!-- PROJECTS:END -->
 
 ## 🛠️ How every KRB app is built
