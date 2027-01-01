@@ -49,14 +49,21 @@ const khem = {
 <b><a href="https://github.com/khemraj73-coder/KRB-DOWNLOADER">Code</a> · <a href="https://github.com/khemraj73-coder/KRB-DOWNLOADER/releases/latest">Download</a></b>
 </td>
 <td width="50%" valign="top">
+<h3>🔤 <a href="https://github.com/khemraj73-coder/nepali-translit">Nepali Translit</a></h3>
+<img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" /> <img src="https://img.shields.io/badge/release-v1.4.0-FF8A5B?style=flat-square" /> <img src="https://img.shields.io/badge/updated-2026--12--31-1B1F4B?style=flat-square" /><br/>
+<sub>A lightweight Roman Nepali to Devanagari transliteration engine.</sub><br/>
+
+<b><a href="https://github.com/khemraj73-coder/nepali-translit">Code</a> · <a href="https://github.com/khemraj73-coder/nepali-translit/releases/latest">Download</a></b>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <h3>⌨️ <a href="https://github.com/khemraj73-coder/nepali-translit-keyboard">Nepali Translit Keyboard</a></h3>
 <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" /> <img src="https://img.shields.io/badge/release-v0.4.0-FF8A5B?style=flat-square" /> <img src="https://img.shields.io/badge/updated-2026--12--31-1B1F4B?style=flat-square" /><br/>
 <sub>Fast, private Android keyboard for Nepali. Type in Roman and get correct Devanagari instantly (&quot;ma ghar jaanchu&quot; → &quot;म घर जान्छु&quot;). Powered by the n…</sub><br/>
 
 <b><a href="https://github.com/khemraj73-coder/nepali-translit-keyboard">Code</a> · <a href="https://github.com/khemraj73-coder/nepali-translit-keyboard/releases/latest">Download</a></b>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3>🗓️ <a href="https://github.com/khemraj73-coder/krb-nepali-patro">Krb Nepali Patro</a></h3>
 <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" /> <img src="https://img.shields.io/badge/release-v0.9.0-FF8A5B?style=flat-square" /> <img src="https://img.shields.io/badge/updated-2026--12--30-1B1F4B?style=flat-square" /><br/>
@@ -64,21 +71,14 @@ const khem = {
 <code>bikram-sambat</code> <code>bs-to-ad</code> <code>calendar-app</code> <code>capacitor</code><br/>
 <b><a href="https://github.com/khemraj73-coder/krb-nepali-patro">Code</a> · <a href="https://github.com/khemraj73-coder/krb-nepali-patro/releases/latest">Download</a> · <a href="https://khemraj73-coder.github.io/krb-nepali-patro/">Live</a></b>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3>🏁 <a href="https://github.com/khemraj73-coder/Type-Mala">Type Mala</a></h3>
 <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" /> <img src="https://img.shields.io/badge/release-v0.4.0-FF8A5B?style=flat-square" /> <img src="https://img.shields.io/badge/updated-2026--12--30-1B1F4B?style=flat-square" /><br/>
 <sub>Advanced Windows typing tutor for Nepali (Devanagari) and English. Adaptive lessons, built-in Nepali keyboard layouts, live WPM and accuracy, heatmaps, games, classroo…</sub><br/>
 
 <b><a href="https://github.com/khemraj73-coder/Type-Mala">Code</a> · <a href="https://github.com/khemraj73-coder/Type-Mala/releases/latest">Download</a></b>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🔤 <a href="https://github.com/khemraj73-coder/nepali-translit">Nepali Translit</a></h3>
-<img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" /> <img src="https://img.shields.io/badge/release-v1.3.0-FF8A5B?style=flat-square" /> <img src="https://img.shields.io/badge/updated-2026--12--30-1B1F4B?style=flat-square" /><br/>
-<sub>A lightweight Roman Nepali to Devanagari transliteration engine.</sub><br/>
-
-<b><a href="https://github.com/khemraj73-coder/nepali-translit">Code</a> · <a href="https://github.com/khemraj73-coder/nepali-translit/releases/latest">Download</a></b>
 </td>
 <td width="50%" valign="top">
 <h3>🧒 <a href="https://github.com/khemraj73-coder/barnamala-sikai">Barnamala Sikai</a></h3>
@@ -138,7 +138,7 @@ const khem = {
 </tr>
 </table>
 
-<sub>🔄 This list updates itself whenever a new public project appears · last sync 2026-12-31 18:52 UTC</sub>
+<sub>🔄 This list updates itself whenever a new public project appears · last sync 2027-01-01 00:48 UTC</sub>
 <!-- PROJECTS:END -->
 
 ## 🛠️ How every KRB app is built
