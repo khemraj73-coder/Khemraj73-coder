@@ -42,6 +42,22 @@ const khem = {
 <table>
 <tr>
 <td width="50%" valign="top">
+<h3>🏁 <a href="https://github.com/khemraj73-coder/Type-Mala">Type Mala</a></h3>
+<img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" /> <img src="https://img.shields.io/badge/release-v0.4.0-FF8A5B?style=flat-square" /> <img src="https://img.shields.io/badge/updated-2027--01--01-1B1F4B?style=flat-square" /><br/>
+<sub>Advanced Windows typing tutor for Nepali (Devanagari) and English. Adaptive lessons, built-in Nepali keyboard layouts, live WPM and accuracy, heatmaps, games, classroo…</sub><br/>
+
+<b><a href="https://github.com/khemraj73-coder/Type-Mala">Code</a> · <a href="https://github.com/khemraj73-coder/Type-Mala/releases/latest">Download</a></b>
+</td>
+<td width="50%" valign="top">
+<h3>🧒 <a href="https://github.com/khemraj73-coder/barnamala-sikai">Barnamala Sikai</a></h3>
+<img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" /> <img src="https://img.shields.io/badge/release-v0.5.0-FF8A5B?style=flat-square" /> <img src="https://img.shields.io/badge/updated-2027--01--01-1B1F4B?style=flat-square" /><br/>
+<sub>बालबालिकाका लागि रमाइलो र सुरक्षित नेपाली सिकाइ एप। वर्णमाला, अंक, शब्द, क्विज, अक्षर लेख्ने अभ्यास र टाइपिङ गेम। Offline चल्छ। विज्ञापन, account र tracking छैन।</sub><br/>
+
+<b><a href="https://github.com/khemraj73-coder/barnamala-sikai">Code</a> · <a href="https://github.com/khemraj73-coder/barnamala-sikai/releases/latest">Download</a></b>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <h3>⚡ <a href="https://github.com/khemraj73-coder/KRB-DOWNLOADER">KRB DOWNLOADER</a></h3>
 <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/release-v0.5.0-FF8A5B?style=flat-square" /> <img src="https://img.shields.io/badge/updated-2026--12--31-1B1F4B?style=flat-square" /><br/>
 <sub>Fast, beautiful, easy-to-use download manager for Windows. Multi-connection resumable downloads with live speed, themes and multi-language support (Nepali, English, Hi…</sub><br/>
@@ -70,22 +86,6 @@ const khem = {
 <sub>Beautiful, accurate Nepali (Bikram Sambat) calendar app for Windows, macOS, Android, iOS and web: BS-AD converter, events, reminders, to-dos, diary, expenses. Nepali a…</sub><br/>
 <code>bikram-sambat</code> <code>bs-to-ad</code> <code>calendar-app</code> <code>capacitor</code><br/>
 <b><a href="https://github.com/khemraj73-coder/krb-nepali-patro">Code</a> · <a href="https://github.com/khemraj73-coder/krb-nepali-patro/releases/latest">Download</a> · <a href="https://khemraj73-coder.github.io/krb-nepali-patro/">Live</a></b>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🏁 <a href="https://github.com/khemraj73-coder/Type-Mala">Type Mala</a></h3>
-<img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" /> <img src="https://img.shields.io/badge/release-v0.4.0-FF8A5B?style=flat-square" /> <img src="https://img.shields.io/badge/updated-2026--12--30-1B1F4B?style=flat-square" /><br/>
-<sub>Advanced Windows typing tutor for Nepali (Devanagari) and English. Adaptive lessons, built-in Nepali keyboard layouts, live WPM and accuracy, heatmaps, games, classroo…</sub><br/>
-
-<b><a href="https://github.com/khemraj73-coder/Type-Mala">Code</a> · <a href="https://github.com/khemraj73-coder/Type-Mala/releases/latest">Download</a></b>
-</td>
-<td width="50%" valign="top">
-<h3>🧒 <a href="https://github.com/khemraj73-coder/barnamala-sikai">Barnamala Sikai</a></h3>
-<img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" /> <img src="https://img.shields.io/badge/release-v0.5.0-FF8A5B?style=flat-square" /> <img src="https://img.shields.io/badge/updated-2026--12--29-1B1F4B?style=flat-square" /><br/>
-<sub>बालबालिकाका लागि रमाइलो र सुरक्षित नेपाली सिकाइ एप। वर्णमाला, अंक, शब्द, क्विज, अक्षर लेख्ने अभ्यास र टाइपिङ गेम। Offline चल्छ। विज्ञापन, account र tracking छैन।</sub><br/>
-
-<b><a href="https://github.com/khemraj73-coder/barnamala-sikai">Code</a> · <a href="https://github.com/khemraj73-coder/barnamala-sikai/releases/latest">Download</a></b>
 </td>
 </tr>
 <tr>
@@ -138,7 +138,7 @@ const khem = {
 </tr>
 </table>
 
-<sub>🔄 This list updates itself whenever a new public project appears · last sync 2027-01-01 17:36 UTC</sub>
+<sub>🔄 This list updates itself whenever a new public project appears · last sync 2027-01-01 23:52 UTC</sub>
 <!-- PROJECTS:END -->
 
 ## 🛠️ How every KRB app is built
